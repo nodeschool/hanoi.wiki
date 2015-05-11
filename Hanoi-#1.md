@@ -17,6 +17,14 @@ Phòng 1001, toà 17T3, 17 Hoàng Đạo Thúy, Trung Hoà, Cầu Giấy
 
 # Công tác chuẩn bị
 
+* Phòng ốc: đã được công ty anh @Logle cho mượn phòng với sức chứa 20 người và có đủ phương tiện trình chiếu, hệ thống wifi tốt, các bàn sê dịch được rất thuận tiện cho việc làm việc nhóm và tổ chức.
+
+* Hướng dẫn viên: đã được sự ủng hộ nhiệt tình của một kĩ sư phần mền giỏi tại Hà Nội.
+
+* Học viên: về cơ bản công tác truyền thông khá tốt, có tới 90 bạn tại Hà Nội đăng kí tham gia ngay lần đầu tiên. Ban tổ chức cũng gửi email nhắc cho từng nhóm tham gia và danh sách chờ trước ngày diễn ra sự kiện 2 ngày.
+
+* Lịch trình: có lịch trình cụ thể dựa trên kinh nghiệm tổ chức tại các thành phố khác nhau trên thế giới.
+
 # Không khí diễn ra
 ![Image 2](https://github.com/nodeschool/hanoi/blob/master/album/HAN%231/WP_20150509_16_56_14_Pro.jpg?raw=true)
 
@@ -54,6 +62,12 @@ Buổi đầu tiên sẽ rất thành công nếu không mắc một số vấn 
 * Nguyên nhân: Do chưa chuẩn bị kinh phí cho khoản nước uống và đồ ăn ngọt nhẹ.
 
 * Khắc phục: Sẽ xin tài trợ cho khoản nước uống hoặc học viên tham gia đóng góp để có nước uống chung.
+
+5.Điều tra sự quan tâm về Nodejs tại Việt Nam
+
+Có 2 vấn đề chính cần thực hiện đó là lập danh sách các công ty đã, đang và sẽ sử dụng Nodejs cho các sản phẩm thương mại của mình cũng như hệ thống nội bộ; và điều tra mức độ quan tâm tới Nodejs của các lập trình viên tại Việt Nam.
+
+Hiện tại, chưa việc nào được thực hiện cả. Trong lần tới, ban tổ chức sẽ cố gắng điều tra xong vấn đề này và cập nhập điều tra hàng tháng.
 
 # Kết luận
 Về cơ bản buổi gặp mặt đầu tiên diễn ra thành công. Thành công này là kết quả của sự ủng hộ, giúp đỡ nhiệt tình từ công ty anh @Logle, [Tinywood Studio](https://www.facebook.com/tinywoodstudio?fref=ts),các anh mentors và các bạn học viên. Tuy nhiên vẫn còn một số điểm yếu cần phải khắc phục ngay. Nguyên nhân của các điểm yếu này đều năm ở khâu tổ chức của ban tổ chức. Một trong những điểm yếu lớn nhất là việc nhắc các bạn xác nhận tham gia. Trong lần tới ban tổ chức sẽ khắc phục những điểm yếu này đồng thời mở rộng quy mô để có thể đáp ứng được nhu cầu của nhiều bạn học viên hơn.
