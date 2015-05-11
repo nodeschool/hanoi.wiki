@@ -23,7 +23,7 @@ Phòng 1001, toà 17T3, 17 Hoàng Đạo Thúy, Trung Hoà, Cầu Giấy
 # Các điểm cần cải thiện
 Buổi đầu tiên sẽ rất thành công nếu không mắc một số vấn đề như:
 
-1. Học viên tham gia
+1.Học viên tham gia
 
 * Hiện tượng: Có 90 bạn đăng kí tham gia, trong đó chỉ có 20 bạn đăng kí đầu tiên được tham gia, các bạn còn lại sẽ chờ tới đợt sau. Nhưng trong số 20 bạn đăng kí tham gia, chỉ có 7 bạn tới và trong số 90 bạn đăng kí tham gia có 3 bạn tới. Kết quả này làm ban tổ chức cũng khá bất ngờ, các bạn đăng kí tới lại không tới, trong khi có rất nhiều bạn trong danh sách chờ gửi email liên lạc xin đi ngay từ buổi đầu mà không được. 
 
@@ -31,7 +31,7 @@ Buổi đầu tiên sẽ rất thành công nếu không mắc một số vấn 
 
 * Khắc phục: Trong lần tới, ban tổ chức sẽ gửi email nhắc trước 3 ngày và yêu cầu các bạn xác nhận tham gia. Nếu bạn nào không xác nhận tham gia thì coi như không được tham dự. Thêm nữa trước ngày tham gia, ban tổ chức sẽ nhắc thêm ở các nhóm trên Facebook và diễn đàn [Nodejs.vn](http://nodejs.vn/).
 
-2. Hướng dẫn viên tham gia:
+2.Hướng dẫn viên tham gia:
 
 * Hiện tượng: Có 3 hướng dẫn viên không tham gia được buổi đầu tiên và đều báo gấp trước 1 ngày diễn ra.
 
@@ -39,7 +39,7 @@ Buổi đầu tiên sẽ rất thành công nếu không mắc một số vấn 
 
 * Khắc phục: Thông báo xác nhận trước ít nhất 3 ngày, để các hướng dẫn viên sắp xếp được công việc.
 
-3. Thêm học viên vào nhóm github
+3.Thêm học viên vào nhóm github
 
 * Hiện tượng: Ban tổ chức không thông báo sớm và kịp thời cho các bạn tham gia buổi hôm đó về việc được tham gia nhóm NodeSchool Hanoi trên [Github](https://github.com/nodeschool/hanoi) và trên [Gitter Chat](https://gitter.im/nodeschool/vietnam-chapter).
 
@@ -47,12 +47,16 @@ Buổi đầu tiên sẽ rất thành công nếu không mắc một số vấn 
 
 * Khắc phục: Mở lịch trình ra khi tổ chức chương trình để tránh bị quên.
 
+4.Nước uống
 
-4. Nước uống
+* Hiện tượng: Do thời gian diễn ra dài và phải nói nhiều nên mọi người khá khát nước. Lúc đó anh Đắc đã phải pha nước chè mời anh em uống. Cái này rất sơ xuất và vô lễ của ban tổ chức, không biết giờ hơn ngoài vừa cám ơn vừa xin lỗi công ty anh.
+
+* Nguyên nhân: Do chưa chuẩn bị kinh phí cho khoản nước uống và đồ ăn ngọt nhẹ.
+
+* Khắc phục: Sẽ xin tài trợ cho khoản nước uống hoặc học viên tham gia đóng góp để có nước uống chung.
 
 # Kết luận
 Về cơ bản buổi gặp mặt đầu tiên diễn ra thành công. Thành công này là kết quả của sự ủng hộ, giúp đỡ nhiệt tình từ công ty anh @Logle, [Tinywood Studio](https://www.facebook.com/tinywoodstudio?fref=ts),các anh mentors và các bạn học viên. Tuy nhiên vẫn còn một số điểm yếu cần phải khắc phục ngay. Nguyên nhân của các điểm yếu này đều năm ở khâu tổ chức của ban tổ chức. Một trong những điểm yếu lớn nhất là việc nhắc các bạn xác nhận tham gia. Trong lần tới ban tổ chức sẽ khắc phục những điểm yếu này đồng thời mở rộng quy mô để có thể đáp ứng được nhu cầu của nhiều bạn học viên hơn.
 
 ![Image 3](https://github.com/nodeschool/hanoi/blob/master/album/HAN%231/WP_20150509_17_23_22_Pro.jpg?raw=true)
-
 
