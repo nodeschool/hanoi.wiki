@@ -28,6 +28,12 @@ Phòng 1001, toà 17T3, 17 Hoàng Đạo Thúy, Trung Hoà, Cầu Giấy
 # Không khí diễn ra
 ![Image 2](https://github.com/nodeschool/hanoi/blob/master/album/HAN%231/WP_20150509_16_56_14_Pro.jpg?raw=true)
 
+Có 10 bạn tham gia, nhưng không khí làm việc rất sôi động. Tuy thời gian dự kiến tổ chức trong 3 tiếng, nhưng do sự hăng say, nhiệt tình học tập và làm việc của tất cả mọi người, workshop phải kéo dài thêm 1 tiếng đồng hồ và để kết thúc cũng không thực sự là dễ dàng chút nào. Mọi người nhiệt tình hỏi và thảo luận làm quen với nhau. Các anh hướng dẫn viên cũng rất nhiệt tình và quan tâm tới từng bạn một, giúp đỡ các bạn tự tin hỏi, tự tin trình bày hơn. Thực sự các anh hướng dẫn viên cũng như các bạn học viên có một buổi làm việc rất năng suất và cũng khá mệt mỏi do tập trung năng lượng trong suốt 4 tiếng đồng hồ liền.
+
+Nhìn chung các bạn tham gia hầu hết ở mức mới làm quen với JavaScript cũng như Nodejs, nên có 2 bài tập lớn các bạn hay chọn là [javascripting](https://github.com/sethvincent/javascripting) và [learnyounode](https://github.com/workshopper/learnyounode). Ban đầu, các bạn cũng có thắc mắc về tham số đầu vào khi chạy chương trình, nhưng với sự giúp đỡ từ các anh hướng dẫn viên, các bạn đã ngay lập tức giải quyết được vấn đề này.
+
+Sau khi kết thúc sự kiện, các bạn học viên đã phát biểu cảm nghĩ của mình cũng như góp ý để chương trình lần tới hoạt động được tốt hơn. Qua cảm nghĩ, qua không khí làm việc có thể thấy cách học tập mới mẻ này mang lại kết quả khá tốt đẹp, các bạn rất hứng thú với chương trình học kiểu này. Tại workshop này, ngoài việc các bạn dành được phần lớn thời gian thực hành, còn được sự hướng dẫn trực tiếp từ các anh hướng dẫn viên vốn là các nhà phát triển phần mềm giỏi tại Hà Nội, cũng như được chia sẻ nhiều về môi trường làm việc, công việc thực tế và các dòng công nghệ cũng như cơ hội của các bạn từ phía doanh nghiệp tại địa phương. Có thể nói ngoài kiến thức, tại đây các bạn còn thêm nhiều mối quan hệ với các bạn mới, các nhà phát triển giỏi và các doanh nghiệp. Những kiến thức và quan hệ này là những hành trang thực sự rất quan trọng cho các bạn trên con đường lập nghiệp.
+
 # Các điểm cần cải thiện
 Buổi đầu tiên sẽ rất thành công nếu không mắc một số vấn đề như:
 
@@ -70,7 +76,6 @@ Có 2 vấn đề chính cần thực hiện đó là lập danh sách các côn
 Hiện tại, chưa việc nào được thực hiện cả. Trong lần tới, ban tổ chức sẽ cố gắng điều tra xong vấn đề này và cập nhập điều tra hàng tháng.
 
 # Kết luận
-Về cơ bản buổi gặp mặt đầu tiên diễn ra thành công. Thành công này là kết quả của sự ủng hộ, giúp đỡ nhiệt tình từ công ty anh @Logle, [Tinywood Studio](https://www.facebook.com/tinywoodstudio?fref=ts),các anh mentors và các bạn học viên. Tuy nhiên vẫn còn một số điểm yếu cần phải khắc phục ngay. Nguyên nhân của các điểm yếu này đều năm ở khâu tổ chức của ban tổ chức. Một trong những điểm yếu lớn nhất là việc nhắc các bạn xác nhận tham gia. Trong lần tới ban tổ chức sẽ khắc phục những điểm yếu này đồng thời mở rộng quy mô để có thể đáp ứng được nhu cầu của nhiều bạn học viên hơn.
+Về cơ bản buổi gặp mặt đầu tiên diễn ra thành công. Thành công này là kết quả của sự ủng hộ, giúp đỡ nhiệt tình từ công ty anh @Logle, [Tinywood Studio](https://www.facebook.com/tinywoodstudio?fref=ts), các anh mentors và các bạn học viên. Tuy nhiên vẫn còn một số điểm yếu cần phải khắc phục ngay. Nguyên nhân của các điểm yếu này đều năm ở khâu tổ chức của ban tổ chức. Một trong những điểm yếu lớn nhất là việc nhắc các bạn xác nhận tham gia. Trong lần tới ban tổ chức sẽ khắc phục những điểm yếu này đồng thời mở rộng quy mô để có thể đáp ứng được nhu cầu của nhiều bạn học viên hơn.
 
 ![Image 3](https://github.com/nodeschool/hanoi/blob/master/album/HAN%231/WP_20150509_17_23_22_Pro.jpg?raw=true)
-
