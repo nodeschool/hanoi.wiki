@@ -15,6 +15,11 @@ Phòng 1001, toà 17T3, 17 Hoàng Đạo Thúy, Trung Hoà, Cầu Giấy
 3. @vietduc1441
 4. @NgaNguyenDuy
 
+## Nội dung
+Thực hiện theo hướng 1 - tự học. Các bạn học viên sẽ tự chọn lấy một bài giảng phù hợp với khả năng của mình và tự học. Các hướng dẫn viên sẽ giúp đỡ khi các bạn học khó khăn, đồng thời giúp các bạn học chậm đẩy nhanh được tiến độ, hiệu quả học tập hơn.
+
+Về một số hướng thực hiện đề xuất hiện tại, các bạn có thể cập nhập tại [đây](https://github.com/nodeschool/hanoi/issues/3).
+
 # Công tác chuẩn bị
 
 * Phòng ốc: đã được công ty anh @Logle cho mượn phòng với sức chứa 20 người và có đủ phương tiện trình chiếu, hệ thống wifi tốt, các bàn xê dịch được rất thuận tiện cho việc làm việc nhóm và tổ chức.
