@@ -68,7 +68,7 @@ Buổi đầu tiên sẽ rất thành công nếu không mắc phải một số
 
 #### 4. Nước uống
 
-* Hiện tượng: Do thời gian diễn ra dài và phải nói nhiều nên mọi người khá khát nước. Lúc đó anh Đắc đã phải pha nước chè mời anh em uống. Cái này rất sơ xuất và vô lễ của ban tổ chức, không biết gì hơn ngoài vừa cám ơn vừa xin lỗi công ty anh.
+* Hiện tượng: Do thời gian diễn ra dài và phải nói nhiều nên mọi người khá khát nước. Lúc đó anh Đắc đã phải pha nước chè mời anh em uống. Về việc này không biết gì hơn ngoài vừa cám ơn vừa xin lỗi công ty anh.
 
 * Nguyên nhân: Do chưa chuẩn bị kinh phí cho khoản nước uống và đồ ăn ngọt nhẹ.
 
