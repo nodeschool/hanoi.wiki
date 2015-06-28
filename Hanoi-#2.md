@@ -31,23 +31,33 @@ Lần 2 này vẫn thực hiện theo hướng hướng 1 - tự học (xem thê
 
 # Không khí diễn ra
 
+Với sự góp mặt của gần 30 lập trình viên, không khí diễn ra khá sôi động (hơi ồn ào chút :dancers:). Nhìn chung mọi người vẫn tập trung nhiều ở 2 phần [`javascript`](https://github.com/sethvincent/javascripting) và [`learnyounode`](https://github.com/workshopper/learnyounode) để học cơ bản về JavaScript và Nodejs. Ngoài ra có một số bạn có làm các phần [http://nodeschool.io/#workshopper-list](http://nodeschool.io/#workshopper-list) và đặt ra một số câu hỏi hóc búa vì chưa bạn nào từng làm về vấn đề đó khá thú vị.
+
+Dưới đây là một số hình ảnh của buổi workshop này.
+
 _Mọi người đang chăm chú nghe anh @dac2205 trình bày_
 ![Image 2](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/4.jpg)
+
 
 _Mọi người tập trung làm việc_
 ![Image 3](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/1.jpg)
 
+
 _Anh @vietduc1441 giải đáp giúp các bạn_
 ![Image 4](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/2.jpg)
+
 
 _Anh @dac2205 say mê giới thiệu về Nodejs_
 ![Image 5](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/3.jpg)
 
+
 _Một bạn học viên đang chăm chú làm bài_
 ![Image 6](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/5.jpg)
 
+
 _Mọi người đang háo hức nghe trình bày_
 ![Image 7](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/6.jpg)
+
 
 _Phòng tổ chức khá rộng_
 ![Image 8](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/8.jpg)
