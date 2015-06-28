@@ -34,13 +34,20 @@ Lần 2 này vẫn thực hiện theo hướng hướng 1 - tự học (xem thê
 _Mọi người đang chăm chú nghe anh @dac2205 trình bày_
 ![Image 2](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/4.jpg)
 
-Có gần 30 bạn tham gia nên thảo luận cũng khá sôi động (hơi ồn ào một chút :dancers:).
-
-Dưới đây là một số hình ảnh khác từ buổi offline lần 2 này.
-
+_Mọi người tập trung làm việc_
 ![Image 3](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/1.jpg)
+
+_Anh @vietduc1441 giải đáp giúp các bạn_
 ![Image 4](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/2.jpg)
+
+_Anh @dac2205 say mê giới thiệu về Nodejs_
 ![Image 5](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/3.jpg)
+
+_Một bạn học viên đang chăm chú làm bài_
 ![Image 6](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/5.jpg)
+
+_Mọi người đang háo hức nghe trình bày_
 ![Image 7](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/6.jpg)
+
+_Phòng tổ chức khá rộng_
 ![Image 8](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/8.jpg)
