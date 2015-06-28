@@ -30,6 +30,8 @@ Lần 2 này vẫn thực hiện theo hướng hướng 1 - tự học (xem thê
 * Lịch trình: có [lịch trình](https://github.com/nodeschool/hanoi/issues/10) cụ thể dựa trên kinh nghiệm từ buổi workshop đầu tiên.
 
 # Không khí diễn ra
+
+_Mọi người đang chăm chú nghe anh @dac2205 trình bày_
 ![Image 2](https://github.com/nodeschool/hanoi/blob/master/album/HAN%232/4.jpg)
 
 Có gần 30 bạn tham gia nên thảo luận cũng khá sôi động (hơi ồn ào một chút :dancers:).
