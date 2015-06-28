@@ -31,8 +31,7 @@ Lần 2 này vẫn thực hiện theo hướng hướng 1 - tự học (xem thê
 
 # Không khí diễn ra
 
-Với sự góp mặt của gần 30 lập trình viên, không khí diễn ra khá sôi động (hơi ồn ào chút :dancers:). Tại buổi workshop này công ty Codelovers Vietnam đã có 1 bài giới thiệu về công ty cũng như giao lưu với các bạn học viên tham gia. 
-Nhìn chung mọi người vẫn tập trung nhiều ở 2 phần [`javascript`](https://github.com/sethvincent/javascripting) và [`learnyounode`](https://github.com/workshopper/learnyounode) để học cơ bản về JavaScript và Nodejs. Ngoài ra cũng có một số bạn có làm các phần [Electives](http://nodeschool.io/#workshopper-list) và đặt ra một số câu hỏi hóc búa vì chưa bạn nào từng làm về vấn đề đó khá thú vị.
+Với sự góp mặt của gần 30 lập trình viên, không khí diễn ra khá sôi động (hơi ồn ào chút :dancers:). Nhìn chung mọi người vẫn tập trung nhiều ở 2 phần [`javascript`](https://github.com/sethvincent/javascripting) và [`learnyounode`](https://github.com/workshopper/learnyounode) để học cơ bản về JavaScript và Nodejs. Ngoài ra cũng có một số bạn có làm các phần [Electives](http://nodeschool.io/#workshopper-list) và đặt ra một số câu hỏi hóc búa vì chưa bạn nào từng làm về vấn đề đó khá thú vị. Cũng tại buổi workshop này công ty Codelovers Vietnam đã có 1 bài giới thiệu về công ty cũng như giao lưu với các bạn học viên tham gia. Việc này có ý nghĩa rất lớn giúp các bạn có cái nhìn về thực tế công việc của ngành IT cũng như mở rộng quan hệ của mình.
 
 Dưới đây là một số hình ảnh của buổi workshop này.
 
